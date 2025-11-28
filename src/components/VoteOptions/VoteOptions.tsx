@@ -1,13 +1,6 @@
 import React from 'react';
 import css from './VoteOptions.module.css';
-
-export type VoteType = 'good' | 'neutral' | 'bad';
-
-export interface Votes {
-  good: number;
-  neutral: number;
-  bad: number;
-}
+import type { VoteType } from "../../types/votes";
 
 interface VoteOptionsProps {
   onVote: (vote: VoteType) => void;
